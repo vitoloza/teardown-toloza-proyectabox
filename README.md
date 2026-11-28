@@ -1,1 +1,24 @@
-# teardown-toloza-proyectabox
+# ProyectaBox · Simulador Teardown
+
+**ProyectaFormosa sin pantalla.** Una caja de escritorio para docentes: le pedís un proyecto en voz alta, te lo cuenta por el parlante y te lo imprime en una ficha de papel térmico.
+
+👉 **Ver el simulador:** https://vitoloza.github.io/teardown-toloza-proyectabox/
+
+Proyecto de origen: [ProyectaFormosa](https://vitoloza.github.io/Proyecta-Formosa/)
+
+## Qué tiene
+
+- El objeto en 3D funcionando: un pedido completo en 8 fases (espera, te ve llegar, escucha, piensa, contesta, imprime, se corta y vuelve a esperar).
+- Un botón por parte: cerebro ESP32-S3, batería 18650, cámara, micrófono, parlante, impresora térmica, sensor de presencia, botón y luz, carcasa.
+- Vistas de cámara y modos: rayos X, corte, desarmada, rótulos y giro.
+- Paneles con datos reales: consumo por pieza, batería, peso (623 g) y medidas (170 × 120 × 110 mm).
+- Panel **¿Cuánto sale?** con la lista de materiales, el total y una versión económica con materiales recuperados.
+- Recorrido automático que explica todo paso a paso.
+
+Un solo archivo HTML que anda sin internet.
+
+---
+
+Trabajo final · Auxiliar en Inteligencia Artificial 2026 · IA al Colorado
+ISFD y T «República Federal de Alemania» · El Colorado, Formosa
+Autor: Toloza
