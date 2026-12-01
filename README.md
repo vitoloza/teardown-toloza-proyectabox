@@ -14,7 +14,7 @@ Proyecto de origen: [ProyectaFormosa](https://vitoloza.github.io/Proyecta-Formos
 - Vistas de cámara y modos: rayos X, corte, desarmada, rótulos y giro.
 - Paneles con datos reales: consumo por pieza, batería, peso (589 g) y medidas (170 × 130 × 75 mm).
 - Panel **¿Cuánto sale?** con la lista de materiales, el total y una versión económica con materiales recuperados.
-- Recorrido automático que explica todo paso a paso.
+- Recorrido automático que explica todo paso a paso, con **narración en voz rioplatense**: tocá el botón 🔊 VOZ en la leyenda de abajo.
 
 Un solo archivo HTML que anda sin internet.
 
