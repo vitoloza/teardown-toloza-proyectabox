@@ -9,9 +9,10 @@ Proyecto de origen: [ProyectaFormosa](https://vitoloza.github.io/Proyecta-Formos
 ## Qué tiene
 
 - El objeto en 3D funcionando: un pedido completo en 8 fases (espera, te ve llegar, escucha, piensa, contesta, imprime, se corta y vuelve a esperar).
-- Un botón por parte: cerebro ESP32-S3, batería 18650, cámara, micrófono, parlante, impresora térmica, sensor de presencia, botón y luz, carcasa.
+- Un botón por parte: cerebro ESP32-S3, batería 18650, cámara, micrófono, parlante, impresora térmica, sensor de presencia, botón y luz, energía de respaldo y carcasa.
+- **Energía de respaldo:** si se acaban las pilas, anda enchufada por USB-C (cargador de celular, power bank o notebook) o con un panel solar plegable de 6 W.
 - Vistas de cámara y modos: rayos X, corte, desarmada, rótulos y giro.
-- Paneles con datos reales: consumo por pieza, batería, peso (583 g) y medidas (170 × 130 × 75 mm).
+- Paneles con datos reales: consumo por pieza, batería, peso (589 g) y medidas (170 × 130 × 75 mm).
 - Panel **¿Cuánto sale?** con la lista de materiales, el total y una versión económica con materiales recuperados.
 - Recorrido automático que explica todo paso a paso.
 
